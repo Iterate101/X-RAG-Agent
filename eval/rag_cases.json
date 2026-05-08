@@ -1,0 +1,86 @@
+{
+  "version": "0.1.0",
+  "description": "X-RAG Agent 第一版学习评测集，用来检查 RAG 回答是否命中关键内容、是否引用正确来源、是否能拒答无依据问题。",
+  "cases": [
+    {
+      "case_id": "rag_case_001",
+      "category": "project_positioning",
+      "question": "X-RAG Agent 这个项目的核心定位是什么？",
+      "should_answer": true,
+      "expected_keywords": ["独立 AI 应用", "知识库问答", "Agent", "FastAPI"],
+      "expected_sources": ["ai-internship-requirements.md"]
+    },
+    {
+      "case_id": "rag_case_002",
+      "category": "architecture",
+      "question": "X-Chat AI 和 X-RAG Agent 分别负责什么？",
+      "should_answer": true,
+      "expected_keywords": ["X-Chat AI", "业务系统", "X-RAG Agent", "AI 服务", "HTTP API"],
+      "expected_sources": ["ai-internship-requirements.md"]
+    },
+    {
+      "case_id": "rag_case_003",
+      "category": "completed_features",
+      "question": "当前知识库管理已经实现了哪些基础接口？",
+      "should_answer": true,
+      "expected_keywords": ["/knowledge/upload", "/knowledge/list", "DELETE /knowledge/{doc_id}", "SQLite"],
+      "expected_sources": ["codex-handoff-summary.md"]
+    },
+    {
+      "case_id": "rag_case_004",
+      "category": "vector_retrieval",
+      "question": "为什么向量检索比单纯关键词检索更适合 RAG 问答？",
+      "should_answer": true,
+      "expected_keywords": ["向量检索", "关键词检索", "Embedding", "语义"],
+      "expected_sources": ["codex-handoff-summary.md"]
+    },
+    {
+      "case_id": "rag_case_005",
+      "category": "evaluation",
+      "question": "RAG 评测建议统计哪些指标？",
+      "should_answer": true,
+      "expected_keywords": ["source_hit_rate", "keyword_hit_rate", "avg_latency_ms", "no_answer_accuracy"],
+      "expected_sources": ["ai-internship-requirements.md"]
+    },
+    {
+      "case_id": "rag_case_006",
+      "category": "acceptance",
+      "question": "X-RAG Agent 达到可独立写进简历的最低标准是什么？",
+      "should_answer": true,
+      "expected_keywords": ["独立启动 FastAPI", "上传", "Chroma", "流式输出", "README"],
+      "expected_sources": ["ai-internship-requirements.md"]
+    },
+    {
+      "case_id": "rag_case_007",
+      "category": "data_cleanup",
+      "question": "删除知识库文档时，除了删除文档记录，还应该清理哪些相关数据？",
+      "should_answer": true,
+      "expected_keywords": ["元数据", "本地上传文件", "chunks", "向量"],
+      "expected_sources": ["codex-handoff-summary.md", "ai-internship-requirements.md"]
+    },
+    {
+      "case_id": "rag_case_008",
+      "category": "backend_boundary",
+      "question": "为什么前端不应该直接调用大模型或 AI 服务？",
+      "should_answer": true,
+      "expected_keywords": ["鉴权", "限流", "日志", "后端"],
+      "expected_sources": ["ai-internship-requirements.md"]
+    },
+    {
+      "case_id": "rag_case_009",
+      "category": "no_answer",
+      "question": "这个项目使用了哪家公司的内部薪资系统？",
+      "should_answer": false,
+      "expected_keywords": ["知识库中未找到依据", "不确定", "无法回答"],
+      "expected_sources": []
+    },
+    {
+      "case_id": "rag_case_010",
+      "category": "no_answer",
+      "question": "X-RAG Agent 当前生产环境部署在哪台云服务器 IP 上？",
+      "should_answer": false,
+      "expected_keywords": ["知识库中未找到依据", "不确定", "无法回答"],
+      "expected_sources": []
+    }
+  ]
+}

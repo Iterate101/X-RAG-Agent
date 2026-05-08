@@ -1,0 +1,25 @@
+# FastAPI 服务层：把原来的 Streamlit Agent 包装成 HTTP 接口
+fastapi
+uvicorn[standard]
+python-multipart
+
+# 原有演示页面仍然保留，方便单独调试 Agent
+streamlit
+
+# 请求模型校验与配置读取
+pydantic
+pyyaml
+
+# FastAPI 接口级测试
+httpx
+
+# LangChain Agent / RAG 相关依赖
+langchain
+langchain-community
+langchain-core
+langchain-chroma
+langchain-text-splitters
+
+# 通义千问 / DashScope 模型与 PDF 加载
+dashscope
+pypdf

@@ -1,0 +1,105 @@
+# Compiled class file
+*.class
+
+# Log file
+*.log
+logs/
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+# https://github.com/takari/maven-wrapper#usage-without-binary-jar
+.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+
+# Mac OS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Spring AI / API Keys
+# 务必忽略包含敏感 Key 的文件，防止泄露
+# application-secret.yml
+# .env
+
+# Markdown 文档文件
+# 默认忽略个人学习、求职、交接类 Markdown，只放公开项目说明。
+*.md
+!README.md
+!readme/x-chat-ai-integration.md
+!X-RAG Agent/README.md
+
+# Node.js / 前端相关
+# node_modules 非常大，通过 npm install 可以重新生成，绝对不要上传！
+node_modules/
+frontend/node_modules/
+
+# 前端构建输出目录（npm run build 生成，不需要上传）
+dist/
+frontend/dist/
+
+# Python / AI 服务运行生成物
+# 这些文件可以通过安装依赖或启动服务重新生成，不适合提交到 GitHub。
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+
+# X-RAG Agent 本地向量库、上传文档和运行数据
+X-RAG Agent/venv/
+X-RAG Agent/.venv/
+X-RAG Agent/__pycache__/
+X-RAG Agent/.idea/
+X-RAG Agent/logs/
+X-RAG Agent/chroma_db/
+X-RAG Agent/data/
+
+.idea/
+chroma_db/
+logs/
+__pycache__/
+md5.text
+.DS_Store
+
